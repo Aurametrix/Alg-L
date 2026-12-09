@@ -49,3 +49,6 @@ Lua - lightweight embeddable scripting language
 + [LiaJIT](https://github.com/LuaJIT/LuaJIT/issues/1475) Syntax Extensions
 + [LuaDB](https://github.com/jncastilho/luadb)
 
++ [Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite: Code](https://github.com/samyeyo/clx)
++ [Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite: Web]([https://github.com/samyeyo/clx](https://samyeyo.github.io/clx))
+
